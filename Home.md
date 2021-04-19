@@ -1,0 +1,2 @@
+Welcome to the Information-Retrieval wiki!
+This project is based on retrieving the information from the data given by user. User can give number of files as input and after he enters a query to be searched , it will go for searching on the file and at the end it will show the file which is most relevant to the query given by user.
